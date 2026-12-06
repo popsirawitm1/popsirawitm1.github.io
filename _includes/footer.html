@@ -1,0 +1,16 @@
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="{{ '/privacy/' | relative_url }}">Privacy Policy · นโยบายความเป็นส่วนตัว</a>
+      <a href="{{ '/terms/' | relative_url }}">Terms of Service · ข้อกำหนดการใช้งาน</a>
+      <a href="{{ '/data-deletion/' | relative_url }}">Data Deletion · การลบข้อมูล</a>
+    </nav>
+    <p class="footer-contact">
+      ติดต่อ / Contact: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+    </p>
+    <p class="footer-note">
+      © {{ site.time | date: "%Y" }} {{ site.brand_name }} · {{ site.owner_name }}<br>
+      This app uses YouTube API Services. เว็บไซต์นี้ไม่ใช้คุกกี้ ไม่มีระบบติดตามผู้เข้าชม · No cookies, no tracking.
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,89 @@
+---
+layout: default
+description: "Pop Studio — ศูนย์รวมช่องของป๊อบ และเครื่องมือภายในของเจ้าของช่อง ใช้ YouTube Data API และ Facebook Graph API เผยแพร่วิดีโอและโพสต์ลงช่อง/เพจของตัวเองเท่านั้น"
+---
+<section class="hero">
+  <div class="container hero-inner">
+    <img class="hero-logo" src="{{ '/logo.png' | relative_url }}" alt="โลโก้ {{ site.brand_name }}" width="120" height="120">
+    <h1 class="hero-title">{{ site.brand_name }}</h1>
+    <p class="hero-sub">ศูนย์รวมทุกช่องของ {{ site.owner_name }}</p>
+    <p class="hero-sub-en" lang="en">All channels by {{ site.owner_name_en }} — in one place</p>
+    <p class="hero-cta"><a class="btn btn-primary" href="#channels">ดูช่องทั้งหมด ↓</a></p>
+  </div>
+</section>
+
+<div class="container">
+
+  <section class="card about-app" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">เกี่ยวกับแอป {{ site.brand_name }} <span class="en-inline" lang="en">/ About the {{ site.brand_name }} app</span></h2>
+
+    <p>
+      <strong>{{ site.brand_name }}</strong> เป็นเครื่องมือภายในของเจ้าของช่อง ใช้ YouTube Data API
+      อัปโหลดวิดีโอ ตั้งเวลาเผยแพร่ ใส่ชื่อ คำอธิบาย แท็ก ปกวิดีโอ และคอมเมนต์ปักหมุด
+      และใช้ Facebook Graph API โพสต์ลงเพจ เฉพาะช่องและเพจที่ฉันเป็นเจ้าของเท่านั้น
+      ไม่เข้าถึงข้อมูลของผู้ใช้อื่น ไม่เปิดให้คนอื่นล็อกอิน
+    </p>
+
+    <p lang="en">
+      <strong>{{ site.brand_name }}</strong> is an internal tool used only by the channel owner.
+      It uses the YouTube Data API to upload videos, schedule their publication, and set titles,
+      descriptions, tags, thumbnails, and the owner's own comment to be pinned on the video. It uses the
+      Facebook Graph API to publish posts to Facebook Pages. It works <strong>only with the YouTube
+      channels and Facebook Pages that I own</strong>. It does not access any other user's data and does
+      not allow anyone else to sign in.
+    </p>
+
+    <ul class="facts">
+      <li><span class="fact-k">ผู้ใช้งาน / Users</span><span class="fact-v">เจ้าของช่องเท่านั้น / Channel owner only</span></li>
+      <li><span class="fact-k">Google / YouTube</span><span class="fact-v">YouTube Data API v3 — <code>youtube.upload</code>, <code>youtube.force-ssl</code>, <code>youtube.readonly</code></span></li>
+      <li><span class="fact-k">Meta</span><span class="fact-v">Facebook Graph API — โพสต์ลงเพจของเจ้าของ / posts to the owner's Pages</span></li>
+      <li><span class="fact-k">ข้อมูล / Data</span><span class="fact-v">ไม่ขาย ไม่แชร์ ไม่ใช้ฝึก AI / Never sold, shared, or used to train AI</span></li>
+    </ul>
+
+    <div class="legal-links" aria-label="Legal documents">
+      <a class="legal-link" href="{{ '/privacy/' | relative_url }}">
+        <span class="legal-link-title">Privacy Policy</span>
+        <span class="legal-link-sub">นโยบายความเป็นส่วนตัว</span>
+      </a>
+      <a class="legal-link" href="{{ '/terms/' | relative_url }}">
+        <span class="legal-link-title">Terms of Service</span>
+        <span class="legal-link-sub">ข้อกำหนดการใช้งาน</span>
+      </a>
+      <a class="legal-link" href="{{ '/data-deletion/' | relative_url }}">
+        <span class="legal-link-title">Data Deletion</span>
+        <span class="legal-link-sub">วิธีขอลบข้อมูล</span>
+      </a>
+    </div>
+
+    <p class="small muted" lang="en">
+      This app uses YouTube API Services. By using it you are bound by the
+      <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>; see also the
+      <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.
+    </p>
+  </section>
+
+  <section id="channels" class="channels" aria-labelledby="channels-title">
+    <h2 id="channels-title" class="section-title">ช่องทั้งหมด <span class="en-inline" lang="en">/ Channels</span></h2>
+    <ul class="channel-grid">
+      {%- for ch in site.data.channels %}
+      <li class="channel-card" style="--ch1: {{ ch.colors.primary }}; --ch2: {{ ch.colors.secondary }}; --ch-accent: {{ ch.colors.accent }};">
+        <div class="channel-card-band" aria-hidden="true"></div>
+        <div class="channel-card-body">
+          <img class="channel-card-logo" src="{{ ch.logo | relative_url }}" alt="โลโก้ช่อง {{ ch.name }}" width="72" height="72" loading="lazy">
+          <div class="channel-card-text">
+            <h3>{{ ch.name }}</h3>
+            {%- if ch.tagline != "" and ch.tagline %}
+            <p class="channel-card-tagline">{{ ch.tagline }}</p>
+            {%- endif %}
+            {%- if ch.category != "" and ch.category %}
+            <p class="channel-card-cat">{{ ch.category }}</p>
+            {%- endif %}
+          </div>
+        </div>
+        <a class="btn btn-channel" href="{{ '/channels/' | append: ch.slug | append: '/' | relative_url }}">ไปหน้าช่อง {{ ch.name }} →</a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+</div>

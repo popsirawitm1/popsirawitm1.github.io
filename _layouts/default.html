@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+{% include head.html %}
+<body class="{{ page.body_class | default: 'page-neutral' }}">
+  <a class="skip-link" href="#main">ข้ามไปเนื้อหา</a>
+{% include header.html %}
+  <main id="main">
+{{ content }}
+  </main>
+{% include footer.html %}
+</body>
+</html>

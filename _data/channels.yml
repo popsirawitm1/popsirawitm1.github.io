@@ -1,0 +1,85 @@
+# =====================================================================
+#  ข้อมูลทุกช่อง — หน้าแรก, หน้าช่อง, Privacy Policy และ sitemap อ่านจากไฟล์นี้
+#
+#  เพิ่มช่องใหม่: ก๊อปปี้ 1 ก้อน (ตั้งแต่ "- slug:" ถึงก่อนก้อนถัดไป) ไปวางท้ายไฟล์ แล้วแก้ค่า
+#  ดูขั้นตอนเต็มใน README.md หัวข้อ "เพิ่มช่องใหม่"
+#
+#  คำอธิบายแต่ละช่อง (field):
+#    slug          ชื่อภาษาอังกฤษตัวเล็ก ไม่มีช่องว่าง ใช้เป็น URL: /channels/<slug>/
+#    name          ชื่อช่อง (ภาษาไทยหรืออังกฤษก็ได้)
+#    name_en       ชื่อช่องภาษาอังกฤษ (ใช้ในส่วนภาษาอังกฤษของ Privacy/Terms)
+#    category      หมวดของช่อง (ไทย)          category_en  (อังกฤษ)
+#    tagline       คำโปรยสั้น ๆ (ไทย)         tagline_en   (อังกฤษ)
+#    description   คำอธิบายยาวในหน้าช่อง (ไม่บังคับ)
+#    colors        primary → secondary คือสีไล่ของหน้าช่อง, accent คือสีจุดเด่น (ปุ่ม/กรอบ)
+#                  accent_text = สีตัวอักษรบนสี accent (สีเข้มถ้า accent สว่าง, #FFFFFF ถ้า accent เข้ม)
+#    logo          path ของโลโก้ช่อง (สี่เหลี่ยมจัตุรัส แนะนำ 400x400 px)
+#    links         ลิงก์แต่ละแพลตฟอร์ม — เว้นว่าง "" ได้ ช่องไหนว่างจะไม่แสดงปุ่ม
+#    disclaimer    ข้อความคำเตือนของช่อง (ไม่บังคับ) — เว้นว่างได้
+# =====================================================================
+
+- slug: ngernkhongpop
+  name: "เงินของป๊อบ"
+  name_en: "Ngern Khong Pop"
+  category: "การเงินส่วนบุคคลสำหรับคนทำงานอายุ 25–44 ปี"
+  category_en: "Personal finance for working people aged 25–44"
+  tagline: "เรื่องเงินง่าย ๆ สำหรับคนทำงาน"
+  tagline_en: "Simple money talk for working people"
+  description: "ช่องการเงินส่วนบุคคลสำหรับคนทำงาน อธิบายเรื่องเงินให้เข้าใจง่าย ดูจบได้บนมือถือ ตั้งแต่การวางแผนเงินเดือน เก็บเงิน ไปจนถึงพื้นฐานการลงทุน"
+  colors:
+    primary: "#2FBF9F"
+    secondary: "#0B6E78"
+    accent: "#FFC93C"
+    accent_text: "#1F2A37"
+  logo: "/assets/channels/ngernkhongpop.png"
+  links:
+    youtube: "https://www.youtube.com/@ngernkhongpop"
+    facebook: ""    # [ลิงก์เพจ Facebook เงินของป๊อบ]
+    tiktok: ""      # [ลิงก์ TikTok ถ้ามี]
+    instagram: ""   # [ลิงก์ Instagram ถ้ามี]
+  disclaimer: "เนื้อหาเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน"
+  disclaimer_en: "For educational purposes only. Not investment advice."
+
+- slug: popworkingnow
+  name: "ป๊อบทำงานอยู่"
+  name_en: "Pop Working Now"
+  category: "ใช้ AI และเทคโนโลยีช่วยงานแบบคนทำงานจริง"
+  category_en: "Using AI and technology for real-world work"
+  tagline: "ใช้ AI ช่วยงานจริง แบบคนทำงานจริง"          # [คำโปรยช่อง — ตอนนี้เป็นร่าง แก้ได้]
+  tagline_en: "Real AI workflows from someone who actually works"
+  description: "แชร์วิธีใช้ AI และเครื่องมือเทคโนโลยีช่วยทำงานจริงในชีวิตประจำวัน ลองจริง ใช้จริง เล่าแบบคนทำงานด้วยกัน"
+  colors:                                            # [สีประจำช่อง — ตอนนี้เป็นร่าง แก้ได้]
+    primary: "#5B5BD6"
+    secondary: "#1E1B4B"
+    accent: "#22D3EE"
+    accent_text: "#0F172A"
+  logo: "/assets/channels/popworkingnow.png"
+  links:
+    youtube: "https://www.youtube.com/@PopWorkingNow"
+    facebook: ""    # [ลิงก์เพจ Facebook ป๊อบทำงานอยู่]
+    tiktok: ""      # [ลิงก์ TikTok ถ้ามี]
+    instagram: ""   # [ลิงก์ Instagram ถ้ามี]
+  disclaimer: ""
+  disclaimer_en: ""
+
+- slug: damlao
+  name: "ดำเล่า"
+  name_en: "Dam Lao"                                 # [ชื่อภาษาอังกฤษของช่อง]
+  category: ""                                       # [ช่องนี้เกี่ยวกับอะไร]
+  category_en: ""                                    # [หมวดภาษาอังกฤษ]
+  tagline: ""                                        # [คำโปรยช่อง]
+  tagline_en: ""
+  description: ""
+  colors:                                            # [สีประจำช่อง — ตอนนี้เป็นร่าง แก้ได้]
+    primary: "#3A3A3C"
+    secondary: "#111111"
+    accent: "#F59E0B"
+    accent_text: "#111111"
+  logo: "/assets/channels/damlao.png"
+  links:
+    youtube: ""     # [ลิงก์ช่อง YouTube เช่น https://www.youtube.com/@handle]
+    facebook: ""    # [ลิงก์เพจ Facebook ดำเล่า]
+    tiktok: ""      # [ลิงก์ TikTok ถ้ามี]
+    instagram: ""   # [ลิงก์ Instagram ถ้ามี]
+  disclaimer: ""
+  disclaimer_en: ""

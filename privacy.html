@@ -1,0 +1,288 @@
+---
+layout: default
+title: "Privacy Policy · นโยบายความเป็นส่วนตัว"
+description: "Privacy Policy of Pop Studio — what data the app accesses through YouTube API Services and the Facebook Graph API, how it is used, stored, and deleted. นโยบายความเป็นส่วนตัวของ Pop Studio"
+permalink: /privacy/
+body_class: page-neutral page-doc
+---
+{%- capture meta_app -%}{%- if site.meta_app_name != "" and site.meta_app_name -%}Meta app “{{ site.meta_app_name }}”{%- else -%}Meta (Facebook) app connected to {{ site.brand_name }}{%- endif -%}{%- endcapture -%}
+{%- capture meta_app_th -%}{%- if site.meta_app_name != "" and site.meta_app_name -%}แอป Meta “{{ site.meta_app_name }}”{%- else -%}แอป Meta (Facebook) ที่เชื่อมกับ {{ site.brand_name }}{%- endif -%}{%- endcapture -%}
+<div class="container doc-wrap">
+  <header class="doc-header">
+    <h1>Privacy Policy <span class="doc-h1-th">นโยบายความเป็นส่วนตัว</span></h1>
+    <p class="doc-meta">
+      <strong>{{ site.brand_name }}</strong><br>
+      Effective date / Last updated: {{ site.policy_date_en }}<br>
+      วันที่มีผลบังคับ / ปรับปรุงล่าสุด: {{ site.policy_date_th }}
+    </p>
+    <nav class="lang-switch" aria-label="Language">
+      <a href="#en">English</a>
+      <a href="#th">ภาษาไทย</a>
+    </nav>
+  </header>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <article class="doc" id="en" lang="en">
+    <h2 class="doc-lang-title">English</h2>
+
+    <h3>1. About this policy</h3>
+    <p>
+      This Privacy Policy explains how <strong>{{ site.brand_name }}</strong> (“the App”, “we”, “I”), operated by
+      {{ site.owner_name_en }} (contact: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>),
+      accesses, uses, stores, shares, and deletes data. It also covers this website
+      (<a href="{{ '/' | absolute_url }}">{{ '/' | absolute_url }}</a>).
+    </p>
+    <p>
+      {{ site.brand_name }} is an <strong>internal tool used only by its owner</strong> to manage the owner's own
+      YouTube channels and Facebook Pages. It is not offered to the public, and no one other than the owner
+      can sign in to it.
+    </p>
+
+    <h3>2. Channels and Pages covered by this policy</h3>
+    <p>This single policy applies to all of the following channels and their Facebook Pages:</p>
+    <ul class="covered">
+      {%- for ch in site.data.channels %}
+      <li>
+        <strong>{{ ch.name }}</strong>{% if ch.name_en != "" and ch.name_en and ch.name_en != ch.name %} ({{ ch.name_en }}){% endif %}
+        {%- if ch.links.youtube != "" and ch.links.youtube %} — YouTube: <a href="{{ ch.links.youtube }}" rel="noopener">{{ ch.links.youtube | remove: "https://" | remove: "www." }}</a>{% endif %}
+        {%- if ch.links.facebook != "" and ch.links.facebook %} — Facebook Page: <a href="{{ ch.links.facebook }}" rel="noopener">{{ ch.links.facebook | remove: "https://" | remove: "www." }}</a>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+
+    <h3>3. Data accessed through Google / YouTube APIs</h3>
+    <p>When the owner signs in with Google and grants access, the App uses the YouTube Data API to access only the owner's own data:</p>
+    <ul>
+      <li><strong>Channel information</strong> of the owner's own channels (channel ID, title, upload playlist) — to choose which channel to publish to.</li>
+      <li><strong>The owner's video list and video details</strong> (title, description, tags, privacy status, scheduled publish time, thumbnail, processing status) — to check upload status and update the owner's own videos.</li>
+      <li><strong>Video uploads</strong> — video files and thumbnail images that the owner selects and sends to YouTube.</li>
+      <li><strong>The owner's own comments</strong> — the comment the owner writes and posts on their own video (for example, a comment to be pinned).</li>
+    </ul>
+    <p>
+      The App does <strong>not</strong> access, collect, or store the personal data of any other user — including viewers,
+      subscribers, other people's comments, private messages, or other Google account data.
+    </p>
+    <p>OAuth scopes requested and why:</p>
+    <dl class="scopes">
+      <dt><code>https://www.googleapis.com/auth/youtube.upload</code></dt>
+      <dd>Upload videos and set thumbnails on the owner's own channel.</dd>
+      <dt><code>https://www.googleapis.com/auth/youtube.force-ssl</code></dt>
+      <dd>Update the owner's own video details (title, description, tags, scheduled publish time) and post the owner's own comment on the owner's videos.</dd>
+      <dt><code>https://www.googleapis.com/auth/youtube.readonly</code></dt>
+      <dd>Read the owner's own channel information and video list to confirm uploads and schedules.</dd>
+    </dl>
+
+    <h3>4. YouTube API Services</h3>
+    <p>
+      <strong>This app uses YouTube API Services.</strong> By using the App, users agree to be bound by the
+      <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>.
+      YouTube is a Google service; please see the
+      <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>
+      for how Google handles data.
+    </p>
+
+    <h3>5. Google API Services User Data Policy (Limited Use)</h3>
+    <p>
+      {{ site.brand_name }}'s use and transfer to any other app of information received from Google APIs will adhere to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>,
+      including the Limited Use requirements. Specifically:
+    </p>
+    <ul>
+      <li>Google user data is used only to provide and improve the user-facing features described above for the owner.</li>
+      <li>Google user data is never transferred to others, except as necessary to provide those features, to comply with applicable law, or as part of a merger or acquisition with notice to the user.</li>
+      <li>Google user data is never used or transferred for serving advertisements, including personalized or retargeted ads.</li>
+      <li>Google user data is never sold, and is never used to determine creditworthiness or for lending purposes.</li>
+      <li>Google user data is never used to develop, improve, or train generalized artificial intelligence or machine-learning models.</li>
+      <li>No human reads Google user data, except with the owner's explicit consent, for security purposes, or to comply with applicable law.</li>
+    </ul>
+
+    <h3>6. How data is stored and protected</h3>
+    <ul>
+      <li>The App stores only the <strong>OAuth access/refresh tokens</strong> it needs to act on the owner's behalf, plus minimal operational records (such as the ID and scheduled time of videos it uploaded). These are kept in secure, access-restricted storage controlled solely by the owner.</li>
+      <li>All communication with Google and Meta APIs uses encrypted HTTPS connections.</li>
+      <li>Video files, thumbnails, titles, descriptions, and tags are prepared by the owner and sent directly to YouTube; the App does not keep copies of data retrieved from YouTube longer than needed, and no longer than 30 days unless refreshed.</li>
+    </ul>
+
+    <h3>7. Data sharing</h3>
+    <p>
+      We do <strong>not</strong> sell, rent, or share any data with third parties. Data is only sent to Google/YouTube and
+      Meta/Facebook themselves, as required to perform the actions the owner requests (for example, uploading a video or
+      publishing a Page post), or when required by law.
+    </p>
+
+    <h3>8. Data retention, deletion, and revoking access</h3>
+    <ul>
+      <li>Tokens and stored data are kept only while the App is in use. When the App is no longer used, or upon request, they are deleted <strong>within {{ site.deletion_days }} days</strong>.</li>
+      <li>If Google access is revoked, all stored tokens and YouTube data related to that account are deleted within 7 days.</li>
+      <li>You can revoke the App's access to your Google account at any time at
+        <a href="https://security.google.com/settings/security/permissions" rel="noopener">https://security.google.com/settings/security/permissions</a>.</li>
+      <li>To request deletion, email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>. See also our <a href="{{ '/data-deletion/' | relative_url }}">Data Deletion</a> page.</li>
+    </ul>
+
+    <h3>9. Meta (Facebook) — Graph API</h3>
+    <p>
+      The {{ meta_app }} uses the Facebook Graph API so the owner can publish posts to the Facebook Pages
+      the owner manages. It accesses only:
+    </p>
+    <ul>
+      <li>The owner's basic Facebook identity required for login (user ID and name);</li>
+      <li>The list of Pages the owner manages (Page ID and name) and Page access tokens;</li>
+      <li>The content the owner publishes (post text, links, images, videos) and the resulting post IDs.</li>
+    </ul>
+    <p>
+      Permissions used are limited to managing the owner's own Pages (such as <code>pages_show_list</code>,
+      <code>pages_read_engagement</code>, and <code>pages_manage_posts</code>). The App does not access friends lists,
+      other users' profiles, private messages, or any data of people who interact with the Pages. Data is never sold or
+      shared, and is deleted on request within {{ site.deletion_days }} days — see the
+      <a href="{{ '/data-deletion/' | relative_url }}">Data Deletion instructions</a>.
+    </p>
+
+    <h3>10. This website: cookies and analytics</h3>
+    <ul>
+      <li>This website uses <strong>no cookies, no analytics, no tracking, no advertising, and no JavaScript</strong>, and it has no forms that collect data.</li>
+      <li>The site is hosted on GitHub Pages; GitHub may process technical data such as IP addresses in server logs for security, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</li>
+      <li>The Kanit font is loaded from Google Fonts, which receives your IP address to deliver the font file (see the <a href="https://developers.google.com/fonts/faq/privacy" rel="noopener">Google Fonts privacy FAQ</a>). Google Fonts does not set cookies.</li>
+      <li>Links to YouTube, Facebook, TikTok, or Instagram take you to third-party sites governed by their own privacy policies.</li>
+    </ul>
+
+    <h3>11. Children</h3>
+    <p>The App and this website are not directed to children under 13, and we do not knowingly collect any data from children.</p>
+
+    <h3>12. Changes to this policy</h3>
+    <p>If this policy changes, the updated version will be posted on this page with a new “Last updated” date.</p>
+
+    <h3>13. Contact</h3>
+    <p>
+      {{ site.owner_name_en }} — {{ site.brand_name }}<br>
+      Email: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a><br>
+      Website: <a href="{{ '/' | absolute_url }}">{{ '/' | absolute_url }}</a>
+    </p>
+  </article>
+
+  <!-- ===================== THAI ===================== -->
+  <article class="doc" id="th" lang="th">
+    <h2 class="doc-lang-title">ภาษาไทย</h2>
+    <p class="muted small">ฉบับภาษาไทยและภาษาอังกฤษมีเนื้อหาเดียวกัน</p>
+
+    <h3>1. เกี่ยวกับนโยบายนี้</h3>
+    <p>
+      นโยบายนี้อธิบายว่า <strong>{{ site.brand_name }}</strong> (“แอป”, “เรา”, “ฉัน”) ซึ่งดำเนินการโดย {{ site.owner_name }}
+      (ติดต่อ: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>) เข้าถึง ใช้ เก็บ แชร์ และลบข้อมูลอย่างไร
+      รวมถึงเว็บไซต์นี้ (<a href="{{ '/' | absolute_url }}">{{ '/' | absolute_url }}</a>)
+    </p>
+    <p>
+      {{ site.brand_name }} เป็น<strong>เครื่องมือภายในที่ใช้โดยเจ้าของเท่านั้น</strong> เพื่อจัดการช่อง YouTube และเพจ Facebook
+      ของเจ้าของเอง ไม่ได้เปิดให้บุคคลทั่วไปใช้ และไม่มีใครนอกจากเจ้าของล็อกอินเข้าใช้งานได้
+    </p>
+
+    <h3>2. ช่องและเพจที่นโยบายนี้ครอบคลุม</h3>
+    <p>นโยบายฉบับนี้ใช้กับทุกช่องและเพจ Facebook ต่อไปนี้:</p>
+    <ul class="covered">
+      {%- for ch in site.data.channels %}
+      <li>
+        <strong>{{ ch.name }}</strong>
+        {%- if ch.links.youtube != "" and ch.links.youtube %} — YouTube: <a href="{{ ch.links.youtube }}" rel="noopener">{{ ch.links.youtube | remove: "https://" | remove: "www." }}</a>{% endif %}
+        {%- if ch.links.facebook != "" and ch.links.facebook %} — เพจ Facebook: <a href="{{ ch.links.facebook }}" rel="noopener">{{ ch.links.facebook | remove: "https://" | remove: "www." }}</a>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+
+    <h3>3. ข้อมูลที่เข้าถึงผ่าน Google / YouTube API</h3>
+    <p>เมื่อเจ้าของล็อกอินด้วย Google และอนุญาตสิทธิ์ แอปใช้ YouTube Data API เข้าถึงเฉพาะข้อมูลของเจ้าของเองเท่านั้น:</p>
+    <ul>
+      <li><strong>ข้อมูลช่อง</strong>ของเจ้าของ (ID ช่อง ชื่อช่อง เพลย์ลิสต์อัปโหลด) — เพื่อเลือกช่องที่จะเผยแพร่</li>
+      <li><strong>รายการวิดีโอและรายละเอียดวิดีโอ</strong>ของเจ้าของ (ชื่อ คำอธิบาย แท็ก สถานะความเป็นส่วนตัว เวลาเผยแพร่ที่ตั้งไว้ ปก สถานะการประมวลผล) — เพื่อตรวจสถานะการอัปโหลดและแก้ไขวิดีโอของตัวเอง</li>
+      <li><strong>การอัปโหลดวิดีโอ</strong> — ไฟล์วิดีโอและรูปปกที่เจ้าของเลือกส่งขึ้น YouTube</li>
+      <li><strong>คอมเมนต์ของเจ้าของเอง</strong> — คอมเมนต์ที่เจ้าของเขียนและโพสต์ใต้วิดีโอของตัวเอง (เช่น คอมเมนต์ที่จะปักหมุด)</li>
+    </ul>
+    <p>แอป<strong>ไม่</strong>เข้าถึง เก็บ หรือรวบรวมข้อมูลส่วนบุคคลของผู้ใช้อื่น ทั้งผู้ชม ผู้ติดตาม คอมเมนต์ของคนอื่น ข้อความส่วนตัว หรือข้อมูลบัญชี Google อื่น ๆ</p>
+    <p>สิทธิ์ (OAuth scope) ที่ขอ และเหตุผล:</p>
+    <dl class="scopes">
+      <dt><code>https://www.googleapis.com/auth/youtube.upload</code></dt>
+      <dd>อัปโหลดวิดีโอและตั้งปกวิดีโอในช่องของเจ้าของ</dd>
+      <dt><code>https://www.googleapis.com/auth/youtube.force-ssl</code></dt>
+      <dd>แก้ไขรายละเอียดวิดีโอของเจ้าของ (ชื่อ คำอธิบาย แท็ก เวลาเผยแพร่) และโพสต์คอมเมนต์ของเจ้าของใต้วิดีโอของตัวเอง</dd>
+      <dt><code>https://www.googleapis.com/auth/youtube.readonly</code></dt>
+      <dd>อ่านข้อมูลช่องและรายการวิดีโอของเจ้าของ เพื่อตรวจสอบการอัปโหลดและการตั้งเวลา</dd>
+    </dl>
+
+    <h3>4. YouTube API Services</h3>
+    <p>
+      <strong>This app uses YouTube API Services.</strong> แอปนี้ใช้บริการ YouTube API ผู้ใช้แอปตกลงปฏิบัติตาม
+      <a href="https://www.youtube.com/t/terms" rel="noopener">ข้อกำหนดการให้บริการของ YouTube (YouTube Terms of Service)</a>
+      และดูวิธีที่ Google จัดการข้อมูลได้ที่
+      <a href="https://policies.google.com/privacy" rel="noopener">นโยบายความเป็นส่วนตัวของ Google (Google Privacy Policy)</a>
+    </p>
+
+    <h3>5. นโยบายข้อมูลผู้ใช้ของ Google API (Limited Use)</h3>
+    <p>
+      การใช้และการส่งต่อข้อมูลที่ได้รับจาก Google API ไปยังแอปอื่นใดของ {{ site.brand_name }} จะเป็นไปตาม
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>
+      รวมถึงข้อกำหนด Limited Use โดย:
+    </p>
+    <ul>
+      <li>ใช้ข้อมูลผู้ใช้จาก Google เฉพาะเพื่อให้บริการฟีเจอร์ที่อธิบายไว้ข้างต้นแก่เจ้าของเท่านั้น</li>
+      <li>ไม่ส่งต่อข้อมูลให้ผู้อื่น ยกเว้นที่จำเป็นต่อการให้บริการฟีเจอร์ดังกล่าว เพื่อปฏิบัติตามกฎหมาย หรือในกรณีควบรวมกิจการโดยแจ้งให้ผู้ใช้ทราบ</li>
+      <li>ไม่ใช้หรือส่งต่อข้อมูลเพื่อการโฆษณา รวมถึงโฆษณาแบบเฉพาะบุคคลหรือ retargeting</li>
+      <li>ไม่ขายข้อมูล และไม่ใช้เพื่อประเมินความน่าเชื่อถือทางเครดิตหรือการให้กู้ยืม</li>
+      <li>ไม่ใช้ข้อมูลเพื่อพัฒนา ปรับปรุง หรือฝึกโมเดล AI หรือ machine learning</li>
+      <li>ไม่มีบุคคลใดอ่านข้อมูล เว้นแต่ได้รับความยินยอมจากเจ้าของ เพื่อความปลอดภัย หรือเพื่อปฏิบัติตามกฎหมาย</li>
+    </ul>
+
+    <h3>6. การเก็บรักษาและความปลอดภัยของข้อมูล</h3>
+    <ul>
+      <li>แอปเก็บเฉพาะ <strong>OAuth access/refresh token</strong> ที่จำเป็นต่อการทำงานแทนเจ้าของ และบันทึกการทำงานขั้นต่ำ (เช่น ID และเวลาเผยแพร่ของวิดีโอที่อัปโหลด) ไว้ในที่จัดเก็บที่ปลอดภัยและจำกัดการเข้าถึง ซึ่งเจ้าของควบคุมแต่เพียงผู้เดียว</li>
+      <li>การสื่อสารกับ API ของ Google และ Meta ทั้งหมดผ่านการเชื่อมต่อ HTTPS ที่เข้ารหัส</li>
+      <li>ไฟล์วิดีโอ ปก ชื่อ คำอธิบาย และแท็ก เจ้าของเป็นผู้เตรียมและส่งตรงไปยัง YouTube แอปไม่เก็บสำเนาข้อมูลที่ดึงมาจาก YouTube นานเกินจำเป็น และไม่เกิน 30 วันหากไม่ได้อัปเดตใหม่</li>
+    </ul>
+
+    <h3>7. การแชร์ข้อมูล</h3>
+    <p>
+      เรา<strong>ไม่</strong>ขาย ไม่ให้เช่า และไม่แชร์ข้อมูลกับบุคคลที่สาม ข้อมูลจะถูกส่งไปยัง Google/YouTube และ Meta/Facebook
+      เท่าที่จำเป็นต่อการทำงานตามที่เจ้าของสั่ง (เช่น อัปโหลดวิดีโอ หรือโพสต์ลงเพจ) หรือเมื่อกฎหมายกำหนดเท่านั้น
+    </p>
+
+    <h3>8. ระยะเวลาเก็บ การลบข้อมูล และการเพิกถอนสิทธิ์</h3>
+    <ul>
+      <li>เก็บ token และข้อมูลเฉพาะช่วงที่ยังใช้งานแอป เมื่อเลิกใช้หรือเมื่อมีคำขอ จะลบ<strong>ภายใน {{ site.deletion_days }} วัน</strong></li>
+      <li>หากมีการเพิกถอนสิทธิ์การเข้าถึงบัญชี Google จะลบ token และข้อมูล YouTube ที่เกี่ยวข้องทั้งหมดภายใน 7 วัน</li>
+      <li>เพิกถอนสิทธิ์ของแอปในบัญชี Google ได้ทุกเมื่อที่
+        <a href="https://security.google.com/settings/security/permissions" rel="noopener">https://security.google.com/settings/security/permissions</a></li>
+      <li>ขอลบข้อมูลได้ทางอีเมล <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> ดูรายละเอียดที่หน้า <a href="{{ '/data-deletion/' | relative_url }}">การลบข้อมูล (Data Deletion)</a></li>
+    </ul>
+
+    <h3>9. Meta (Facebook) — Graph API</h3>
+    <p>{{ meta_app_th }} ใช้ Facebook Graph API เพื่อให้เจ้าของโพสต์ลงเพจ Facebook ที่ตัวเองดูแล โดยเข้าถึงเฉพาะ:</p>
+    <ul>
+      <li>ข้อมูลพื้นฐานของบัญชี Facebook ของเจ้าของที่จำเป็นต่อการล็อกอิน (user ID และชื่อ)</li>
+      <li>รายชื่อเพจที่เจ้าของดูแล (Page ID และชื่อเพจ) และ Page access token</li>
+      <li>เนื้อหาที่เจ้าของโพสต์ (ข้อความ ลิงก์ รูป วิดีโอ) และ ID ของโพสต์</li>
+    </ul>
+    <p>
+      สิทธิ์ที่ใช้จำกัดเฉพาะการจัดการเพจของเจ้าของ (เช่น <code>pages_show_list</code>, <code>pages_read_engagement</code>,
+      <code>pages_manage_posts</code>) ไม่เข้าถึงรายชื่อเพื่อน โปรไฟล์ของผู้อื่น ข้อความส่วนตัว หรือข้อมูลของคนที่มีปฏิสัมพันธ์กับเพจ
+      ไม่ขาย ไม่แชร์ และลบเมื่อมีคำขอภายใน {{ site.deletion_days }} วัน — ดู<a href="{{ '/data-deletion/' | relative_url }}">วิธีขอลบข้อมูล</a>
+    </p>
+
+    <h3>10. เว็บไซต์นี้: คุกกี้และ analytics</h3>
+    <ul>
+      <li>เว็บไซต์นี้<strong>ไม่ใช้คุกกี้ ไม่มี analytics ไม่มีระบบติดตาม ไม่มีโฆษณา และไม่มี JavaScript</strong> และไม่มีฟอร์มเก็บข้อมูลใด ๆ</li>
+      <li>เว็บไซต์โฮสต์บน GitHub Pages ซึ่ง GitHub อาจประมวลผลข้อมูลทางเทคนิค เช่น IP address ใน server log เพื่อความปลอดภัย ตาม <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a></li>
+      <li>ฟอนต์ Kanit โหลดจาก Google Fonts ซึ่งจะได้รับ IP address ของคุณเพื่อส่งไฟล์ฟอนต์ (ดู <a href="https://developers.google.com/fonts/faq/privacy" rel="noopener">Google Fonts privacy FAQ</a>) Google Fonts ไม่ตั้งคุกกี้</li>
+      <li>ลิงก์ไป YouTube, Facebook, TikTok หรือ Instagram จะพาไปยังเว็บไซต์ของบุคคลที่สาม ซึ่งมีนโยบายความเป็นส่วนตัวของตัวเอง</li>
+    </ul>
+
+    <h3>11. เด็ก</h3>
+    <p>แอปและเว็บไซต์นี้ไม่ได้มุ่งเป้าไปที่เด็กอายุต่ำกว่า 13 ปี และเราไม่เก็บข้อมูลของเด็กโดยเจตนา</p>
+
+    <h3>12. การเปลี่ยนแปลงนโยบาย</h3>
+    <p>หากมีการแก้ไขนโยบาย จะประกาศฉบับใหม่ในหน้านี้พร้อมวันที่ปรับปรุงล่าสุด</p>
+
+    <h3>13. ติดต่อ</h3>
+    <p>
+      {{ site.owner_name }} — {{ site.brand_name }}<br>
+      อีเมล: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a><br>
+      เว็บไซต์: <a href="{{ '/' | absolute_url }}">{{ '/' | absolute_url }}</a>
+    </p>
+  </article>
+</div>

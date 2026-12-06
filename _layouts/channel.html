@@ -1,0 +1,63 @@
+{%- assign ch = site.data.channels | where: "slug", page.slug | first -%}
+<!doctype html>
+<html lang="th">
+{% include head.html %}
+<body class="page-channel" style="--ch1: {{ ch.colors.primary }}; --ch2: {{ ch.colors.secondary }}; --ch-accent: {{ ch.colors.accent }}; --ch-accent-text: {{ ch.colors.accent_text | default: '#1F2A37' }};">
+  <a class="skip-link" href="#main">ข้ามไปเนื้อหา</a>
+{% include header.html %}
+  <main id="main">
+    <section class="ch-hero">
+      <div class="container ch-hero-inner">
+        <img class="ch-logo" src="{{ ch.logo | relative_url }}" alt="โลโก้ช่อง {{ ch.name }}" width="112" height="112">
+        <div>
+          {%- if ch.category != "" and ch.category %}
+          <p class="ch-category">{{ ch.category }}</p>
+          {%- endif %}
+          <h1 class="ch-name">{{ ch.name }}</h1>
+          {%- if ch.name_en != "" and ch.name_en and ch.name_en != ch.name %}
+          <p class="ch-name-en" lang="en">{{ ch.name_en }}</p>
+          {%- endif %}
+          {%- if ch.tagline != "" and ch.tagline %}
+          <p class="ch-tagline">{{ ch.tagline }}</p>
+          {%- endif %}
+        </div>
+      </div>
+    </section>
+
+    <div class="container ch-body">
+      {%- if ch.description != "" and ch.description %}
+      <section class="card">
+        <h2>เกี่ยวกับช่อง</h2>
+        <p>{{ ch.description }}</p>
+        {%- if ch.tagline_en != "" and ch.tagline_en %}
+        <p class="muted" lang="en">{{ ch.tagline_en }}</p>
+        {%- endif %}
+      </section>
+      {%- endif %}
+
+      <section class="card">
+        <h2>ติดตามช่องนี้</h2>
+        {%- assign has_link = false -%}
+        {%- for l in ch.links -%}{%- if l[1] != "" and l[1] -%}{%- assign has_link = true -%}{%- endif -%}{%- endfor -%}
+        {%- if has_link %}
+        {% include channel-links.html ch=ch %}
+        {%- else %}
+        <p class="muted">ลิงก์ของช่องนี้กำลังจะมาเร็ว ๆ นี้</p>
+        {%- endif %}
+      </section>
+
+      {%- if ch.disclaimer != "" and ch.disclaimer %}
+      <aside class="ch-disclaimer" role="note">
+        <strong>⚠ {{ ch.disclaimer }}</strong>
+        {%- if ch.disclaimer_en != "" and ch.disclaimer_en %}
+        <span lang="en">{{ ch.disclaimer_en }}</span>
+        {%- endif %}
+      </aside>
+      {%- endif %}
+
+      <p class="ch-back"><a href="{{ '/#channels' | relative_url }}">← ดูช่องทั้งหมดของ {{ site.brand_name }}</a></p>
+    </div>
+  </main>
+{% include footer.html %}
+</body>
+</html>

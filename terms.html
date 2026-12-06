@@ -1,0 +1,147 @@
+---
+layout: default
+title: "Terms of Service · ข้อกำหนดการใช้งาน"
+description: "Terms of Service of Pop Studio and its channels — YouTube Terms of Service compliance, educational content disclaimer, copyright, and limitation of liability. ข้อกำหนดการใช้งานของ Pop Studio"
+permalink: /terms/
+body_class: page-neutral page-doc
+---
+<div class="container doc-wrap">
+  <header class="doc-header">
+    <h1>Terms of Service <span class="doc-h1-th">ข้อกำหนดการใช้งาน</span></h1>
+    <p class="doc-meta">
+      <strong>{{ site.brand_name }}</strong><br>
+      Effective date / Last updated: {{ site.policy_date_en }}<br>
+      วันที่มีผลบังคับ / ปรับปรุงล่าสุด: {{ site.policy_date_th }}
+    </p>
+    <nav class="lang-switch" aria-label="Language">
+      <a href="#en">English</a>
+      <a href="#th">ภาษาไทย</a>
+    </nav>
+  </header>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <article class="doc" id="en" lang="en">
+    <h2 class="doc-lang-title">English</h2>
+
+    <h3>1. Acceptance</h3>
+    <p>
+      These Terms apply to the <strong>{{ site.brand_name }}</strong> app, this website
+      (<a href="{{ '/' | absolute_url }}">{{ '/' | absolute_url }}</a>), and the content of all channels listed on it
+      (“the Service”), operated by {{ site.owner_name_en }}. By using the Service you agree to these Terms and to our
+      <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>.
+    </p>
+
+    <h3>2. The Service</h3>
+    <p>
+      {{ site.brand_name }} is an internal tool used only by its owner to upload, schedule, and manage videos on the owner's
+      own YouTube channels and to publish posts on the owner's own Facebook Pages. It does not provide accounts or sign-in
+      for anyone else and does not access other users' data.
+    </p>
+
+    <h3>3. YouTube Terms of Service</h3>
+    <p>
+      This app uses YouTube API Services. Anyone using the App must comply with and is bound by the
+      <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>
+      and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.
+      Use of Facebook features must also comply with <a href="https://www.facebook.com/terms.php" rel="noopener">Meta's Terms of Service</a>
+      and Meta Platform Terms.
+    </p>
+
+    <h3>4. Educational content — not financial or investment advice</h3>
+    <p>
+      All content on our channels (including {% for ch in site.data.channels %}{{ ch.name }}{% unless forloop.last %}, {% endunless %}{% endfor %})
+      is provided for <strong>general information and educational purposes only</strong>. It is <strong>not investment,
+      financial, tax, legal, or other professional advice</strong>. Investing involves risk; you are solely responsible for
+      your own decisions. Please do your own research and consult a licensed professional before making financial decisions.
+    </p>
+
+    <h3>5. Copyright and content</h3>
+    <p>
+      All videos, images, logos, text, and other content of each channel are owned by {{ site.owner_name_en }} or used with
+      permission, and are protected by copyright. You may watch and share links to the content, but you may not copy,
+      re-upload, modify, or use it commercially without prior written permission. Trademarks such as YouTube, Google,
+      Facebook, TikTok, and Instagram belong to their respective owners.
+    </p>
+
+    <h3>6. Third-party links</h3>
+    <p>The Service links to third-party platforms (YouTube, Facebook, TikTok, Instagram). We are not responsible for their content, policies, or availability.</p>
+
+    <h3>7. Disclaimer and limitation of liability</h3>
+    <p>
+      The Service and all content are provided “as is” and “as available”, without warranties of any kind. To the maximum
+      extent permitted by law, {{ site.owner_name_en }} is not liable for any direct, indirect, incidental, or consequential
+      loss or damage arising from the use of, or reliance on, the Service or its content, including any financial loss.
+    </p>
+
+    <h3>8. Changes</h3>
+    <p>We may update these Terms from time to time. The updated version will be posted on this page with a new “Last updated” date.</p>
+
+    <h3>9. Governing law</h3>
+    <p>These Terms are governed by the laws of Thailand.</p>
+
+    <h3>10. Contact</h3>
+    <p>Email: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+  </article>
+
+  <!-- ===================== THAI ===================== -->
+  <article class="doc" id="th" lang="th">
+    <h2 class="doc-lang-title">ภาษาไทย</h2>
+    <p class="muted small">ฉบับภาษาไทยและภาษาอังกฤษมีเนื้อหาเดียวกัน</p>
+
+    <h3>1. การยอมรับข้อกำหนด</h3>
+    <p>
+      ข้อกำหนดนี้ใช้กับแอป <strong>{{ site.brand_name }}</strong> เว็บไซต์นี้
+      (<a href="{{ '/' | absolute_url }}">{{ '/' | absolute_url }}</a>) และเนื้อหาของทุกช่องที่แสดงในเว็บไซต์ (“บริการ”)
+      ซึ่งดำเนินการโดย {{ site.owner_name }} การใช้บริการถือว่าคุณยอมรับข้อกำหนดนี้และ
+      <a href="{{ '/privacy/' | relative_url }}">นโยบายความเป็นส่วนตัว</a>
+    </p>
+
+    <h3>2. ลักษณะของบริการ</h3>
+    <p>
+      {{ site.brand_name }} เป็นเครื่องมือภายในที่ใช้โดยเจ้าของเท่านั้น เพื่ออัปโหลด ตั้งเวลา และจัดการวิดีโอในช่อง YouTube
+      ของเจ้าของ และโพสต์ลงเพจ Facebook ของเจ้าของ ไม่มีบัญชีหรือการล็อกอินสำหรับบุคคลอื่น และไม่เข้าถึงข้อมูลของผู้ใช้อื่น
+    </p>
+
+    <h3>3. ข้อกำหนดการให้บริการของ YouTube</h3>
+    <p>
+      แอปนี้ใช้บริการ YouTube API (This app uses YouTube API Services.) ผู้ที่ใช้แอปต้องปฏิบัติตามและผูกพันตาม
+      <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>
+      และ <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>
+      การใช้ฟีเจอร์ของ Facebook ต้องปฏิบัติตาม <a href="https://www.facebook.com/terms.php" rel="noopener">ข้อกำหนดของ Meta</a> และ Meta Platform Terms ด้วย
+    </p>
+
+    <h3>4. เนื้อหาเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน/การเงิน</h3>
+    <p>
+      เนื้อหาทั้งหมดในช่องของเรา (รวมถึง {% for ch in site.data.channels %}{{ ch.name }}{% unless forloop.last %}, {% endunless %}{% endfor %})
+      จัดทำขึ้น<strong>เพื่อให้ข้อมูลทั่วไปและเพื่อการศึกษาเท่านั้น ไม่ใช่คำแนะนำการลงทุน การเงิน ภาษี กฎหมาย
+      หรือคำแนะนำทางวิชาชีพอื่นใด</strong> การลงทุนมีความเสี่ยง คุณต้องรับผิดชอบการตัดสินใจของตัวเอง
+      ควรศึกษาข้อมูลเพิ่มเติมและปรึกษาผู้เชี่ยวชาญที่มีใบอนุญาตก่อนตัดสินใจทางการเงิน
+    </p>
+
+    <h3>5. ลิขสิทธิ์และเนื้อหา</h3>
+    <p>
+      วิดีโอ รูปภาพ โลโก้ ข้อความ และเนื้อหาอื่นของแต่ละช่องเป็นลิขสิทธิ์ของ {{ site.owner_name }} หรือใช้โดยได้รับอนุญาต
+      คุณรับชมและแชร์ลิงก์ได้ แต่ห้ามคัดลอก อัปโหลดซ้ำ ดัดแปลง หรือใช้เชิงพาณิชย์โดยไม่ได้รับอนุญาตเป็นลายลักษณ์อักษร
+      เครื่องหมายการค้า เช่น YouTube, Google, Facebook, TikTok และ Instagram เป็นของเจ้าของแต่ละราย
+    </p>
+
+    <h3>6. ลิงก์ไปยังบุคคลที่สาม</h3>
+    <p>บริการมีลิงก์ไปยังแพลตฟอร์มของบุคคลที่สาม (YouTube, Facebook, TikTok, Instagram) เราไม่รับผิดชอบต่อเนื้อหา นโยบาย หรือความพร้อมใช้งานของแพลตฟอร์มเหล่านั้น</p>
+
+    <h3>7. ข้อจำกัดความรับผิด</h3>
+    <p>
+      บริการและเนื้อหาทั้งหมดให้บริการ “ตามสภาพ” โดยไม่มีการรับประกันใด ๆ ภายในขอบเขตสูงสุดที่กฎหมายอนุญาต
+      {{ site.owner_name }} ไม่รับผิดต่อความเสียหายใด ๆ ทั้งทางตรง ทางอ้อม หรือที่เป็นผลสืบเนื่อง
+      รวมถึงความสูญเสียทางการเงิน ที่เกิดจากการใช้หรือการอ้างอิงบริการหรือเนื้อหา
+    </p>
+
+    <h3>8. การเปลี่ยนแปลง</h3>
+    <p>เราอาจแก้ไขข้อกำหนดนี้เป็นครั้งคราว โดยจะประกาศฉบับใหม่ในหน้านี้พร้อมวันที่ปรับปรุงล่าสุด</p>
+
+    <h3>9. กฎหมายที่ใช้บังคับ</h3>
+    <p>ข้อกำหนดนี้อยู่ภายใต้กฎหมายแห่งราชอาณาจักรไทย</p>
+
+    <h3>10. ติดต่อ</h3>
+    <p>อีเมล: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+  </article>
+</div>

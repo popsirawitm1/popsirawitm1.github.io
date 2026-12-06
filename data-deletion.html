@@ -1,0 +1,116 @@
+---
+layout: default
+title: "Data Deletion · การลบข้อมูล"
+description: "How to request deletion of your data from Pop Studio and how to remove the app from your Facebook or Google account settings. วิธีขอลบข้อมูลจาก Pop Studio"
+permalink: /data-deletion/
+body_class: page-neutral page-doc
+---
+{%- capture subject -%}Data Deletion Request - {{ site.brand_name }}{%- endcapture -%}
+{%- assign subject_enc = subject | url_encode | replace: "+", "%20" -%}
+{%- assign mailto = "mailto:" | append: site.contact_email | append: "?subject=" | append: subject_enc -%}
+<div class="container doc-wrap">
+  <header class="doc-header">
+    <h1>Data Deletion Instructions <span class="doc-h1-th">วิธีขอลบข้อมูล</span></h1>
+    <p class="doc-meta">
+      <strong>{{ site.brand_name }}</strong>{% if site.meta_app_name != "" and site.meta_app_name %} · Meta app: {{ site.meta_app_name }}{% endif %}<br>
+      Last updated: {{ site.policy_date_en }} · ปรับปรุงล่าสุด: {{ site.policy_date_th }}
+    </p>
+    <nav class="lang-switch" aria-label="Language">
+      <a href="#en">English</a>
+      <a href="#th">ภาษาไทย</a>
+    </nav>
+  </header>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <article class="doc" id="en" lang="en">
+    <h2 class="doc-lang-title">English</h2>
+
+    <p>
+      {{ site.brand_name }} is an internal tool used only by its owner. It stores only the OAuth / Page access tokens and
+      minimal records needed to publish to the owner's own YouTube channels and Facebook Pages (see the
+      <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>). If you believe the App holds any data about you,
+      you can have it deleted in either of the ways below.
+    </p>
+
+    <h3>Option 1 — Request deletion by email</h3>
+    <ol>
+      <li>Send an email to <a href="{{ mailto }}"><strong>{{ site.contact_email }}</strong></a>
+        with the subject <strong>“{{ subject }}”</strong>.</li>
+      <li>Please include:
+        <ul>
+          <li>Your name as shown on Facebook or Google;</li>
+          <li>Your Facebook user ID, or the name/URL of the Facebook Page, or the Google account email involved;</li>
+          <li>What you would like deleted (for example: “all data”).</li>
+        </ul>
+      </li>
+      <li>We will confirm receipt within 7 days and delete all related data <strong>within {{ site.deletion_days }} days</strong>
+        of your request, then reply by email to confirm the deletion is complete.</li>
+    </ol>
+    <p class="small muted">Please do not send passwords or other sensitive information. We will never ask for your password.</p>
+
+    <h3>Option 2 — Remove the app yourself on Facebook</h3>
+    <ol>
+      <li>On Facebook, open <strong>Settings &amp; privacy → Settings</strong>.</li>
+      <li>Go to <strong>Apps and websites</strong> (for Page permissions, also check <strong>Business integrations</strong>).</li>
+      <li>Find <strong>{% if site.meta_app_name != "" and site.meta_app_name %}{{ site.meta_app_name }}{% else %}the {{ site.brand_name }} app{% endif %}</strong> and click <strong>Remove</strong>.</li>
+      <li>Optionally tick the option to delete posts/activity the app published on your behalf, then confirm.</li>
+    </ol>
+    <p>
+      Direct link: <a href="https://www.facebook.com/settings?tab=applications" rel="noopener">facebook.com/settings?tab=applications</a>.
+      Removing the app immediately invalidates its access tokens; any remaining data is deleted within {{ site.deletion_days }} days.
+    </p>
+
+    <h3>Google / YouTube access</h3>
+    <p>
+      To remove the App's access to a Google account, visit
+      <a href="https://security.google.com/settings/security/permissions" rel="noopener">https://security.google.com/settings/security/permissions</a>,
+      select {{ site.brand_name }}, and choose <strong>Remove access</strong>. Related tokens and YouTube data are deleted within 7 days.
+    </p>
+  </article>
+
+  <!-- ===================== THAI ===================== -->
+  <article class="doc" id="th" lang="th">
+    <h2 class="doc-lang-title">ภาษาไทย</h2>
+
+    <p>
+      {{ site.brand_name }} เป็นเครื่องมือภายในที่ใช้โดยเจ้าของเท่านั้น เก็บเฉพาะ OAuth / Page access token และบันทึกขั้นต่ำ
+      ที่จำเป็นต่อการโพสต์ลงช่อง YouTube และเพจ Facebook ของเจ้าของเอง (ดู<a href="{{ '/privacy/' | relative_url }}">นโยบายความเป็นส่วนตัว</a>)
+      หากคุณคิดว่าแอปมีข้อมูลเกี่ยวกับคุณ สามารถขอลบได้ 2 วิธีดังนี้
+    </p>
+
+    <h3>วิธีที่ 1 — ส่งอีเมลขอลบข้อมูล</h3>
+    <ol>
+      <li>ส่งอีเมลมาที่ <a href="{{ mailto }}"><strong>{{ site.contact_email }}</strong></a>
+        หัวข้อ <strong>“{{ subject }}”</strong></li>
+      <li>ในอีเมลกรุณาระบุ:
+        <ul>
+          <li>ชื่อของคุณตามที่แสดงบน Facebook หรือ Google</li>
+          <li>Facebook user ID หรือชื่อ/ลิงก์เพจ Facebook หรืออีเมลบัญชี Google ที่เกี่ยวข้อง</li>
+          <li>ข้อมูลที่ต้องการให้ลบ (เช่น “ลบทั้งหมด”)</li>
+        </ul>
+      </li>
+      <li>เราจะตอบรับภายใน 7 วัน และลบข้อมูลที่เกี่ยวข้องทั้งหมด<strong>ภายใน {{ site.deletion_days }} วัน</strong>นับจากวันที่ได้รับคำขอ
+        แล้วแจ้งยืนยันทางอีเมลเมื่อลบเสร็จ</li>
+    </ol>
+    <p class="small muted">ไม่ต้องส่งรหัสผ่านหรือข้อมูลอ่อนไหวใด ๆ มา เราจะไม่ขอรหัสผ่านของคุณเด็ดขาด</p>
+
+    <h3>วิธีที่ 2 — ลบแอปออกเองจากการตั้งค่า Facebook</h3>
+    <ol>
+      <li>ใน Facebook ไปที่ <strong>การตั้งค่าและความเป็นส่วนตัว → การตั้งค่า</strong> (Settings &amp; privacy → Settings)</li>
+      <li>เลือก <strong>แอปและเว็บไซต์</strong> (Apps and websites) — สำหรับสิทธิ์ของเพจ ให้ดูที่ <strong>การผสานการทำงานทางธุรกิจ</strong> (Business integrations) ด้วย</li>
+      <li>หา <strong>{% if site.meta_app_name != "" and site.meta_app_name %}{{ site.meta_app_name }}{% else %}แอป {{ site.brand_name }}{% endif %}</strong> แล้วกด <strong>ลบ</strong> (Remove)</li>
+      <li>เลือกลบโพสต์/กิจกรรมที่แอปเคยโพสต์แทนคุณได้ถ้าต้องการ แล้วกดยืนยัน</li>
+    </ol>
+    <p>
+      ลิงก์ตรง: <a href="https://www.facebook.com/settings?tab=applications" rel="noopener">facebook.com/settings?tab=applications</a>
+      เมื่อลบแอป token ของแอปจะใช้ไม่ได้ทันที และข้อมูลที่เหลือจะถูกลบภายใน {{ site.deletion_days }} วัน
+    </p>
+
+    <h3>สิทธิ์ของ Google / YouTube</h3>
+    <p>
+      ถอนสิทธิ์ของแอปจากบัญชี Google ได้ที่
+      <a href="https://security.google.com/settings/security/permissions" rel="noopener">https://security.google.com/settings/security/permissions</a>
+      เลือก {{ site.brand_name }} แล้วกด <strong>นำสิทธิ์เข้าถึงออก</strong> (Remove access) token และข้อมูล YouTube ที่เกี่ยวข้องจะถูกลบภายใน 7 วัน
+    </p>
+  </article>
+</div>

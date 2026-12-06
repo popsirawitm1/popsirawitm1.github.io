@@ -1,0 +1,54 @@
+{%- if page.layout == "channel" -%}
+  {%- assign ch = site.data.channels | where: "slug", page.slug | first -%}
+  {%- assign pg_title = ch.name | append: " | " | append: site.brand_name -%}
+  {%- if ch.tagline != "" and ch.tagline -%}
+    {%- assign pg_desc = ch.name | append: " — " | append: ch.tagline -%}
+  {%- else -%}
+    {%- assign pg_desc = ch.name | append: " — หนึ่งในช่องของ " | append: site.brand_name -%}
+  {%- endif -%}
+  {%- assign pg_image = ch.logo -%}
+  {%- assign pg_theme = ch.colors.secondary -%}
+{%- else -%}
+  {%- if page.title -%}
+    {%- assign pg_title = page.title | append: " | " | append: site.brand_name -%}
+  {%- else -%}
+    {%- assign pg_title = site.brand_name -%}
+  {%- endif -%}
+  {%- assign pg_desc = page.description | default: site.description -%}
+  {%- assign pg_image = "/assets/og.png" -%}
+  {%- assign pg_theme = "#1F2A37" -%}
+{%- endif -%}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ pg_title | escape }}</title>
+  <meta name="description" content="{{ pg_desc | strip_html | strip_newlines | escape }}">
+  <meta name="author" content="{{ site.owner_name | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta name="theme-color" content="{{ pg_theme }}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.brand_name | escape }}">
+  <meta property="og:title" content="{{ pg_title | escape }}">
+  <meta property="og:description" content="{{ pg_desc | strip_html | strip_newlines | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ pg_image | absolute_url }}">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="{% if page.layout == 'channel' %}summary{% else %}summary_large_image{% endif %}">
+  <meta name="twitter:title" content="{{ pg_title | escape }}">
+  <meta name="twitter:description" content="{{ pg_desc | strip_html | strip_newlines | escape }}">
+  <meta name="twitter:image" content="{{ pg_image | absolute_url }}">
+{%- if site.google_site_verification != "" and site.google_site_verification %}
+  <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+{%- endif %}
+
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>

@@ -1,0 +1,47 @@
+# =====================================================================
+#  ข้อมูลแบรนด์รวม — แก้ที่ไฟล์นี้ที่เดียว ทุกหน้าจะเปลี่ยนตาม
+#  (แก้ไฟล์นี้แล้วต้อง push ใหม่ GitHub Pages จะ build ให้เองใน 1-2 นาที)
+# =====================================================================
+
+# ชื่อแบรนด์/ชื่อแอป — ต้องตรงกับ "App name" ใน Google Cloud > Branding ทุกตัวอักษร
+brand_name: "Pop Studio"
+
+# ชื่อเจ้าของที่แสดงต่อสาธารณะ
+owner_name: "ป๊อบ (Pop)"
+owner_name_en: "Pop"
+
+# อีเมลติดต่อสาธารณะ — ใช้อันเดียวกับ "User support email" ใน Google Cloud
+contact_email: "popworks002@gmail.com"
+
+# ชื่อแอปใน Meta (Facebook) — เว้นว่างได้ ถ้าใส่ จะแสดงในหน้า Privacy / Data Deletion
+meta_app_name: ""   # [ชื่อแอปใน Meta เช่น "Pop Working Now Poster"]
+
+# วันที่มีผลบังคับ / อัปเดตล่าสุดของนโยบาย (แก้ทุกครั้งที่แก้เนื้อหา Privacy/Terms)
+policy_date_th: "6 ธันวาคม 2569"
+policy_date_en: "December 6, 2026"
+
+# ลบข้อมูลภายในกี่วันหลังได้รับคำขอ
+deletion_days: 30
+
+# ยืนยันโดเมนกับ Google Search Console แบบ meta tag (ทางเลือก ถ้าไม่ได้ใช้ไฟล์ google[xxxx].html)
+# ใส่เฉพาะค่าใน content="..." เช่น "AbCdEf123..." ถ้าใช้วิธีไฟล์ HTML ให้เว้นว่างไว้
+google_site_verification: ""
+
+# =====================================================================
+#  ตั้งค่าเว็บ (ปกติไม่ต้องแก้)
+# =====================================================================
+title: "Pop Studio"
+description: "Pop Studio — ศูนย์รวมช่อง YouTube และเพจ Facebook ของป๊อบ และเครื่องมือภายในสำหรับอัปโหลดและเผยแพร่วิดีโอของเจ้าของช่อง"
+url: "https://popsirawitm1.github.io"   # ถ้ามีโดเมนของตัวเอง เปลี่ยนตรงนี้ + เพิ่มไฟล์ CNAME
+baseurl: ""
+lang: "th"
+permalink: pretty
+
+markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - _tools
+  - .idea
