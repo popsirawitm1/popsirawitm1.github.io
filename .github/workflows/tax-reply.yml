@@ -2,8 +2,8 @@ name: tax-reply
 # Replies to "ภาษี" comments on the FB Page with the tax-checklist image (see _tools/tax_reply.py).
 # Needs repo secrets FB_PAGE_ID and FB_PAGE_TOKEN (Settings > Secrets and variables > Actions).
 on:
-  schedule:
-    - cron: "*/10 * * * *"  # GitHub may run it a few minutes late
+  # schedule: (turned off by pop 2026-12-10)
+  #   - cron: "*/10 * * * *"  # GitHub may run it a few minutes late
   workflow_dispatch:
 concurrency: tax-reply
 jobs:
